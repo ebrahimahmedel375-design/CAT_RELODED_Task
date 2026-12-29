@@ -5,7 +5,7 @@
    Median: arrange the values in ascending order then check the middle value this is the median; you can use it if you have random values as price of products in supermarket.
    Mode: the most frequent value; you can use it if you have missing value and want to fill it.
 
-2) 
+2) Actually they have the same target to determine how the curve spread around the mean, but variance square the values.
 
 3) Left and Right skewness are cases in histogram which most of the values are high or low;
    In Left skewed: Mean is less than median, Median in the center, Mode is greater than median.
