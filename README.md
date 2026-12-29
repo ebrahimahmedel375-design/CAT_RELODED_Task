@@ -15,7 +15,7 @@
 
 5) Population: is the entire group -->Sample: is small subset of this group; yes why not?
 
-6) 
+6) discrete variable used mostly in counting something and cannot contain decimal values; while continuous variable used in measuring and can be a decimal number.
 
 7) 
 
@@ -28,14 +28,14 @@
    Variance = ((1 - 7.3) ^ 2) + .... + (14 - 7.3) ^ 2) / 20 = 22.255
    Standard deviation = square root 22.255 = 4.72
 
-2) 
+2) we will use the whole group not only the sample.
 
 >Question 3:
 1) Left skewed --> Mode will be the highest value.
                    Mean will affect by the tail.
                    Median doesn't affect.
 >Question 4:
-1) 
+1) containers are the place which keep our data as variables or arrays.
 
 2)
 
