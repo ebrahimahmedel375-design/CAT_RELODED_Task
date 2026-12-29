@@ -25,8 +25,8 @@
 1) Mean = (1 + 1 + 1 + 3 + 3 + 3 + 4 + 4 + 6 + 7 + 9 + 9 + 9 + 9 + 11 + 12 + 13 + 13 + 14 + 14) / 20 = 7.3
    Median = (7 + 9) / 2 = 8
    Mode = 9
-   Variance
-   Standard deviation
+   Variance = ((1 - 7.3) ^ 2) + .... + (14 - 7.3) ^ 2) / 20 = 22.255
+   Standard deviation = square root 22.255 = 4.72
 
 2) 
 
